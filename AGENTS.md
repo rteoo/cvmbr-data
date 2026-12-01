@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Canonical agent contract for this repository — it guides Claude Code, Codex, and any other coding agent. `CLAUDE.md` is a single `@AGENTS.md` import so Claude Code auto-loads these rules; make all edits here, never fork guidance into `CLAUDE.md`.
+Canonical agent contract for this repository — it guides Claude Code, Codex, and any other coding agent. Make all edits here; never fork guidance into a repository `CLAUDE.md`.
 
 ## Project
 
