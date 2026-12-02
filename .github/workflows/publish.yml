@@ -62,11 +62,13 @@ jobs:
           name: python-package-distributions
           path: dist/
           if-no-files-found: error
+          retention-days: 30
 
   publish:
     name: Publish to PyPI
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: pypi
       url: https://pypi.org/p/cvmbr-data
